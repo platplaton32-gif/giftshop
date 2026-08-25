@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Giftshop — подарки и мерч</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Top bar -->
+<div class="topbar">
+  <div class="container topbar-inner">
+    <nav class="topbar-links">
+      <a href="#">О компании</a>
+      <a href="#">Где купить</a>
+      <a href="#">Стать дилером</a>
+      <a href="#">Новости</a>
+      <a href="#">Частые вопросы</a>
+      <a href="#">Контакты</a>
+    </nav>
+    <a class="topbar-phone" href="tel:88002225543">8 (800) 222-55-43</a>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="header">
+  <div class="container header-inner">
+    <a href="/" class="logo" aria-label="Giftshop — на главную">
+      <span class="logo-mark">G</span>
+      <span class="logo-text">giftshop<br /><small>подарки и мерч</small></span>
+    </a>
+
+    <button class="btn-primary catalog-btn" type="button">
+      <span class="icon-burger"></span> Каталог
+    </button>
+
+    <div class="search">
+      <input type="text" placeholder="Я ищу..." />
+      <span class="search-icons">
+        <button aria-label="Поиск по фото"></button>
+        <button aria-label="Фильтр"></button>
+        <button aria-label="Найти" class="search-submit"></button>
+      </span>
+    </div>
+
+    <div class="header-actions">
+      <span class="header-icon" title="Сравнение"></span>
+      <span class="header-icon" title="Избранное"></span>
+      <span class="header-icon" title="Профиль"></span>
+    </div>
+  </div>
+</header>
+
+<!-- Category nav -->
+<nav class="catnav">
+  <div class="container catnav-inner">
+    <a href="#" class="catnav-item active">★ Новинки</a>
+    <a href="#" class="catnav-item">Наличие в Москве</a>
+    <a href="#" class="catnav-item">Термокружки</a>
+    <a href="#" class="catnav-item">Подарки и мерч до 1500 руб.</a>
+    <span class="catnav-arrow">›</span>
+  </div>
+</nav>
+
+<main>
+
+  <!-- Hero banner -->
+  <section class="container hero">
+    <button class="hero-arrow hero-arrow-left" aria-label="Назад">‹</button>
+    <div class="hero-slide">
+      <div class="hero-media placeholder-block placeholder-dark">
+        <span class="placeholder-label">Фото товара</span>
+      </div>
+      <div class="hero-copy">
+        <h1 class="hero-title">БОКАЛЫ<br />НА МАГНИТЕ</h1>
+        <p class="hero-sub">SplitGlass</p>
+      </div>
+    </div>
+    <button class="hero-arrow hero-arrow-right" aria-label="Вперёд">›</button>
+    <button class="hero-chat" aria-label="Чат с поддержкой">💬</button>
+  </section>
+
+  <!-- News / promo grid -->
+  <section class="container promo-grid">
+    <article class="promo-card promo-card-wide promo-purple">
+      <div class="promo-eyebrow">9 сентября 2026</div>
+      <div class="promo-date">24 <span>августа</span></div>
+      <p class="promo-desc">Встречаемся 9 сентября на выставке Содружество</p>
+      <span class="promo-tag">новости</span>
+      <div class="promo-media placeholder-block placeholder-purple"></div>
+    </article>
+
+    <article class="promo-card">
+      <div class="promo-media placeholder-block placeholder-photo"></div>
+      <div class="promo-body">
+        <div class="promo-date">18 <span>августа</span></div>
+        <p class="promo-desc">Всё необходимое для перерыва</p>
+        <span class="promo-tag">новости</span>
+      </div>
+    </article>
+
+    <article class="promo-card">
+      <div class="promo-media placeholder-block placeholder-photo"></div>
+      <div class="promo-body">
+        <div class="promo-date">11 <span>августа</span></div>
+        <p class="promo-desc">Сила титана. Лёгкость каждый день</p>
+        <span class="promo-tag">новости</span>
+      </div>
+    </article>
+
+    <article class="promo-card">
+      <div class="promo-media placeholder-block placeholder-photo"></div>
+      <div class="promo-body">
+        <div class="promo-date">5 <span>августа</span></div>
+        <p class="promo-desc">Холод там, где он нужен</p>
+        <span class="promo-tag">новости</span>
+      </div>
+    </article>
+
+    <article class="promo-card">
+      <div class="promo-media placeholder-block placeholder-dark"></div>
+      <div class="promo-body">
+        <div class="promo-date">29 <span>июля</span></div>
+        <p class="promo-desc">Nordic Drift. Приспособится к любую погоду</p>
+        <span class="promo-tag">новости</span>
+      </div>
+    </article>
+  </section>
+
+  <!-- Popular categories -->
+  <section class="container categories">
+    <h2 class="section-title">Популярные категории</h2>
+
+    <div class="categories-grid">
+      <div class="cat-col">
+        <h3>Бутылки и термокружки</h3>
+        <ul>
+          <li><a href="#">Бутылки</a></li>
+          <li><a href="#">Пластиковые бутылки</a></li>
+          <li><a href="#">Спортивные бутылки</a></li>
+          <li><a href="#">Стеклянные бутылки</a></li>
+          <li><a href="#">Термобутылки</a></li>
+          <li><a href="#">Термокружки</a></li>
+          <li><a href="#">Термокружки с ручкой</a></li>
+          <li><a href="#">Термосы</a></li>
+        </ul>
+      </div>
+
+      <div class="cat-col">
+        <h3>Рюкзаки</h3>
+        <ul>
+          <li><a href="#">Антикражные рюкзаки</a></li>
+          <li><a href="#">Городские рюкзаки</a></li>
+          <li><a href="#">Плавящие рюкзаки</a></li>
+          <li><a href="#">Рюкзаки XD Design</a></li>
+          <li><a href="#">Рюкзаки для ноутбука</a></li>
+          <li><a href="#">Рюкзаки на шлейке</a></li>
+          <li><a href="#">Рюкзаки-невидимки</a></li>
+        </ul>
+      </div>
+
+      <div class="cat-col">
+        <h3>Подарки в офис</h3>
+        <ul>
+          <li><a href="#">Premium ручки и канцелярия</a></li>
+          <li><a href="#">Блокноты</a></li>
+          <li><a href="#">Блокноты в мягкой обложке</a></li>
+          <li><a href="#">Блокноты в твёрдой обложке</a></li>
+          <li><a href="#">Блокноты с ручками</a></li>
+          <li><a href="#">Канцтовары</a></li>
+          <li><a href="#">Набор ручек</a></li>
+          <li><a href="#">Органайзеры</a></li>
+          <li><a href="#">Пластиковые ручки</a></li>
+          <li><a href="#">Ручки</a></li>
+        </ul>
+      </div>
+
+      <div class="cat-col">
+        <h3>Подарки для дома</h3>
+        <ul>
+          <li><a href="#">Диффузоры</a></li>
+          <li><a href="#">Кружки</a></li>
+          <li><a href="#">Ланч-боксы</a></li>
+          <li><a href="#">Настольные игры</a></li>
+          <li><a href="#">Пледы</a></li>
+          <li><a href="#">Полотенца</a></li>
+          <li><a href="#">Посуда</a></li>
+          <li><a href="#">Раздвижные дрели</a></li>
+          <li><a href="#">Стаканы</a></li>
+          <li><a href="#">Стаканы для кофе</a></li>
+          <li><a href="#">Тарелки</a></li>
+          <li><a href="#">Фартуки</a></li>
+          <li><a href="#">Халаты</a></li>
+          <li><a href="#">Штопоры</a></li>
+          <li><a href="#">Ланчи</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="categories-grid categories-grid-secondary">
+      <div class="cat-col">
+        <h3>Коллекции</h3>
+        <ul>
+          <li><a href="#">Twins</a></li>
+          <li><a href="#">VINCA Bottlware</a></li>
+          <li><a href="#">VINCA Ryder</a></li>
+          <li><a href="#">VINCA Marton</a></li>
+          <li><a href="#">VINCA SoftSkin</a></li>
+          <li><a href="#">Vibe</a></li>
+          <li><a href="#">VINCA Kortoved</a></li>
+          <li><a href="#">VINCA Marlon</a></li>
+          <li><a href="#">VINCA Time</a></li>
+          <li><a href="#">VINCA Logan</a></li>
+          <li><a href="#">Trebonn SplitGlass</a></li>
+          <li><a href="#">VINCA Arton</a></li>
+          <li><a href="#">VINCA Acode</a></li>
+          <li><a href="#">VINCA I:lorno</a></li>
+          <li><a href="#">VINCA Nombtonn</a></li>
+          <li><a href="#">VINCA Parks</a></li>
+          <li><a href="#">VINCA Tosca</a></li>
+          <li><a href="#">VINCA Volona</a></li>
+          <li><a href="#">VINCA игры</a></li>
+          <li><a href="#">KPNTO URBAN</a></li>
+        </ul>
+      </div>
+
+      <div class="cat-col">
+        <h3>Популярные теги</h3>
+        <ul class="tags-list">
+          <li><a href="#" class="tag tag-blue"># Новинки</a></li>
+          <li><a href="#" class="tag tag-red"># Скидка 50%</a></li>
+          <li><a href="#" class="tag tag-green"># Эко</a></li>
+        </ul>
+        <button class="btn-secondary">Все товары</button>
+      </div>
+    </div>
+
+    <p class="about-copy">
+      Giftshop — твой проводник в мир эксклюзивных подарков и мерча.
+      Европейские бренды, объединённые общей целью — создать стильные, современные
+      и функциональные вещи без вреда для планеты.
+      Наша миссия — сделать дизайн доступным, чтобы подарки и мерч не только решали
+      маркетинговые задачи бизнеса, но и становились предметом гордости.
+    </p>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container footer-top">
+    <div class="footer-brand">
+      <a href="/" class="logo logo-footer">
+        <span class="logo-mark">G</span>
+        <span class="logo-text">giftshop<br /><small>подарки и мерч</small></span>
+      </a>
+      <p>
+        Поставщик дизайнерских бизнес-подарков и мерча. 12 эксклюзивных
+        брендов оптом со склада в Москве и Европе. Рюкзаки XD Design,
+        электронника Vonmahlen, термокружки Swiss Peak, товары для дома
+        Ukiyo от производителя.
+      </p>
+      <a href="mailto:info@giftshop.example" class="footer-mail">info@giftshop.example</a>
+      <a href="#" class="footer-link">Как проехать</a>
+
+      <form class="footer-subscribe" onsubmit="return false;">
+        <label>Подписаться на рассылку</label>
+        <input type="email" placeholder="Ваш email" required />
+        <label class="check"><input type="checkbox" required /> Согласен на обработку персональных данных</label>
+        <label class="check"><input type="checkbox" required /> Согласен с политикой обработки персональных данных</label>
+        <button type="submit" class="btn-primary">Подписаться</button>
+      </form>
+    </div>
+
+    <div class="footer-col">
+      <h4>О нас</h4>
+      <ul>
+        <li><a href="#">О компании</a></li>
+        <li><a href="#">Новости</a></li>
+        <li><a href="#">Бренды</a></li>
+        <li><a href="#">Дилерам</a></li>
+        <li><a href="#">Частые вопросы</a></li>
+        <li><a href="#">Презентация</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Каталог</h4>
+      <ul>
+        <li><a href="#">Одежда</a></li>
+        <li><a href="#">Спецодежда</a></li>
+        <li><a href="#">Коллекции</a></li>
+        <li><a href="#">Подарки в офис</a></li>
+        <li><a href="#">Сумки</a></li>
+        <li><a href="#">Бутылки и термокружки</a></li>
+        <li><a href="#">Подарки для дома</a></li>
+        <li><a href="#">Рюкзаки</a></li>
+        <li><a href="#">Активный отдых и спорт</a></li>
+        <li><a href="#">Зонты и аксессуары</a></li>
+        <li><a href="#">Инструменты</a></li>
+        <li><a href="#">Электроника</a></li>
+        <li><a href="#">Подарки и праздники</a></li>
+        <li><a href="#">ESG подарки</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col footer-col-right">
+      <h4>Теги</h4>
+      <ul>
+        <li><a href="#">Скидка 50%</a></li>
+        <li><a href="#">Эко</a></li>
+        <li><a href="#">Новинки</a></li>
+      </ul>
+
+      <div class="footer-contacts">
+        <span>Регион России</span>
+        <a href="tel:88002225543">8 (800) 222-55-43</a>
+        <span>Москва, Клиентская поддержка</span>
+        <a href="tel:89257151925">8 (925) 715-19-25</a>
+      </div>
+
+      <div class="footer-social">
+        <a href="#" aria-label="Telegram" class="social-icon"></a>
+        <a href="#" aria-label="ВКонтакте" class="social-icon"></a>
+        <a href="#" aria-label="YouTube" class="social-icon"></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="brand-strip">
+    <div class="container brand-strip-inner">
+      <span class="brand-logo">XDDESIGN</span>
+      <span class="brand-logo brand-logo-script">trebonn</span>
+      <span class="brand-logo">xoopar</span>
+      <span class="brand-logo">VONMÄHLEN</span>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>© Copyright 2016-2026 Giftshop. Все права защищены.</p>
+    <a href="#">Политика обработки персональных данных</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
